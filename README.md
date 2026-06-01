@@ -2,6 +2,8 @@ SEEKIE – AI-Powered Job Portal
 
 SEEKIE is a full-stack job portal that integrates AI-driven mock interviews and a personalized career coach, helping users enhance their skills, prepare for interviews, and explore job opportunities efficiently.
 
+📄 Published Research Paper: SEEKIE: A Smart AI Based Job Portal Using MERN Stack (IJRAR, Volume 12, Issue 2, May 2025)
+
 🚀 Key Features
 
 Job Portal Functionality: Browse, search, and apply for jobs. User authentication using Clerk. Responsive and interactive UI with React.
